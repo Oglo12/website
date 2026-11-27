@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc 3.10.2" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Oglo's Website (desmos_creations::index)</title>
   <style>
@@ -10,6 +10,12 @@
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
     span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
     div.columns{display: flex; gap: 1.5em;}
     div.column{flex: auto;}
     @media screen {
@@ -26,8 +32,27 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
-  </style>
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
   <link rel="stylesheet" href="./PER_HTML/style.css" />
   <link rel="icon" type="image/png" href="./PER_HTML/icon.png">
   <meta name="description" content="Fuck vibe coding. Code is art.">
@@ -59,6 +84,8 @@
 <iframe src="https://www.desmos.com/calculator/4oo4wttpqh?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0">
 </iframe>
 <iframe src="https://www.desmos.com/calculator/sw5oifdjhg?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0">
+</iframe>
+<iframe src="https://www.desmos.com/calculator/tyvvaq0zzm?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder="0">
 </iframe>
 <h2 id="d-1">3D</h2>
 <p><a href="https://www.desmos.com/3d/83c42693e1">DFT 3D</a></p>
